@@ -1,1 +1,6 @@
-{"versionCode":19,"versionName":"1.1","note":"学习通搭子版本源"}
+{
+  "versionCode": 20,
+  "versionName": "1.2",
+  "changelog": "更新内容：\n1.点更新自动跳转网盘下载 \n2.每次打开自动检测新版本 \n3.修复版本检测误判为最新版本的问题 \n4.修复bug "
+}
+
